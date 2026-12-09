@@ -1,0 +1,39 @@
+/* ==========================================================
+   Portofolio Ibkar Ramadan
+   ========================================================== */
+
+/* 1. Variabel */
+:root {
+  --bg: #f6f4ef;
+  --surface: #edeae2;
+  --ink: #1b1a17;
+  --ink-soft: #57534e;
+  --line: #d6d1c7;
+  --accent: #1e4d3b;
+  --accent-ink: #f6f4ef;
+
+  --font-serif: "Newsreader", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --step-2: clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem);
+  --step-4: clamp(2.5rem, 1.6rem + 4.5vw, 5rem);
+
+  --space-s: 0.75rem;
+  --space-m: 1.5rem;
+  --space-l: clamp(3rem, 2rem + 5vw, 6rem);
+  --header-h: 3.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161513;
+    --surface: #1f1d1a;
+    --ink: #eae6df;
+    --ink-soft: #a8a198;
+    --line: #34312c;
+    --accent: #7fb69a;
+    --accent-ink: #161513;
+  }
+}
