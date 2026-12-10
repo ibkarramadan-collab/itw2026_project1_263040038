@@ -760,3 +760,10 @@ a {
     scroll-behavior: auto !important;
   }
 }
+
+.contact__pill {
+  /* properti lama tetap */
+  flex-wrap: wrap;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
