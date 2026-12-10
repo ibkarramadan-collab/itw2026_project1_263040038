@@ -27,10 +27,43 @@
         --accent-soft: #e3f2eb;
         --accent-border: #b8dccb;
         --accent-ink: #ffffff;
-      }
+        --font-serif: "Newsreader", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 
+      --step-0: clamp(0.98rem, 0.94rem + 0.2vw, 1.08rem);
+      --step-2: clamp(1.45rem, 1.2rem + 1.3vw, 2.15rem);
+      --step-4: clamp(2.6rem, 1.8rem + 4vw, 4.75rem);
+
+      --space-s: 0.75rem;
+      --space-m: 1.5rem;
+      --space-l: clamp(3.25rem, 2.2rem + 4.5vw, 5.5rem);
+      --header-h: 4.25rem;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow-sm: 0 2px 10px rgba(20, 45, 34, 0.04);
+      --shadow-md: 0 14px 34px rgba(20, 45, 34, 0.08);
+    }
+
+    /*Reset & Background Corak Kotak-Kotak + Cahaya Lembut */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+    
+     html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 1rem);
+     }
       
-
+body {
+      margin: 0;
+      color: var(--ink);
+      font: var(--step-0) / 1.7 var(--font-sans);
+      overflow-x: hidden;
+      background-color: var(--bg);
+}
 
     </style>
   <body>
