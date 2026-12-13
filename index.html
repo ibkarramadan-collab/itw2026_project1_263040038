@@ -3,260 +3,282 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Portofolio Ibkar Ramadan, mahasiswa Teknik Informatika Universitas Pasundan yang sedang belajar membangun halaman web dengan HTML dan CSS.">
-  <title>Ibkar Ramadan | Portofolio Web</title>
-  <link rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314533C'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23FBFAF7'%3EI%3C/text%3E%3C/svg%3E">
+    content="Portofolio pribadi Ibkar Ramadan, mahasiswa Teknik Informatika Universitas Pasundan.">
+  <title>Ibkar Ramadan | Portofolio</title>
+  <link rel="icon" href="asset/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <header class="site-header">
-    <a class="brand" href="#hero">Ibkar</a>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle">
-    <label for="nav-toggle" class="nav-burger">
-      <span class="sr-only">Buka atau tutup menu navigasi</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-        aria-hidden="true">
-        <line class="nav-burger line nav-burger line top" x1="4" y1="6" x2="20" y2="6" />
-        <line class="nav-burger line nav-burger line mid" x1="4" y1="12" x2="20" y2="12" />
-        <line class="nav-burger line nav-burger line 
-      bot" x1="4" y1="18" x2="20" y2="18" />
-      </svg>
-    </label>
-    <nav class="site-nav" aria-label="Navigasi utama">
-      <ul class="site-nav__list">
-        <li><a class="site-nav__link" href="#about">Tentang</a></li>
-        <li><a class="site-nav__link" href="#skills">Keahlian</a></li>
-        <li><a class="site-nav__link" href="#projects">Karya</a></li>
-        <li><a class="site-nav__link" href="#contact">Kontak</a></li>
-      </ul>
-    </nav>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a class="brand" href="#hero">Ibkar</a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#projects">Karya</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
+    <!-- Hero -->
     <section class="hero" id="hero">
-      <div class="hero intro">
-        <span class="hero__badge">
-          <span class="hero__dot" aria-hidden="true"></span>
-          Mahasiswa Teknik Informatika · UNPAS
-        </span>
-        <h1 class="hero__name">Ibkar Ramadan</h1>
-        <p class="hero__tagline">
-          Menyusun halaman web yang rapi, mudah dibaca, dan tertata melalui fondasi HTML dan CSS.
-        </p>
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="#projects">Lihat karya</a>
-          <a class="btn btn--ghost" href="#contact">Hubungi saya</a>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="hero-badge">
+            <span class="hero-dot"></span>
+            Mahasiswa Teknik Informatika · UNPAS
+          </span>
+          <h1>Ibkar Ramadan</h1>
+          <p class="hero-tagline">
+            Mahasiswa Teknik Informatika yang sedang mendalami pembuatan tampilan web menggunakan HTML dan CSS.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Lihat project</a>
+            <a class="btn btn-outline" href="#contact">Hubungi saya</a>
+          </div>
         </div>
+
+        <figure class="hero-frame">
+          <img class="hero-photo" src="asset/pp.jpeg" alt="Foto profil Ibkar Ramadan">
+        </figure>
       </div>
-      <figure class="hero-frame">
-        <img class="hero-photo" src="asset/pp.jpeg" width="640" height="800"
-          alt="Foto profil Ibkar Ramadan, mahasiswa Teknik Informatika Universitas Pasundan">
-      </figure>
     </section>
 
+    <!-- Tentang Saya -->
     <section class="section" id="about">
-      <div class="section__header">
-        <span class="section__index">01.</span>
-        <h2 class="section__title">Tentang saya</h2>
-      </div>
-      <div class="section__body">
+      <div class="container section-grid">
+        <div class="section-header">
+          <span class="section-number">01.</span>
+          <h2 class="section-title">Tentang saya</h2>
+        </div>
+
         <div class="about-card">
           <p>
-            Halo, saya Ibkar Ramadan (biasa dipanggil Ibkar), mahasiswa Teknik Informatika di Universitas Pasundan
-            (UNPAS). Saat ini saya sedang membangun fondasi perancangan dan pengembangan web dengan fokus awal pada
-            penguasaan HTML dan CSS yang rapi serta terstruktur.
+            Halo, saya Ibkar Ramadan, mahasiswa Teknik Informatika di Universitas Pasundan (UNPAS). Saat ini saya
+            sedang fokus mempelajari dasar-dasar pengembangan web, terutama dalam menyusun struktur HTML dan mengatur
+            tampilan dengan CSS.
           </p>
           <p>
-            Bagi saya, halaman web yang baik lahir dari kombinasi tata letak yang jelas, tipografi yang nyaman dibaca,
-            dan kode yang tertata. Portofolio ini menjadi ruang dokumentasi sekaligus pijakan awal untuk terus
-            mengembangkan keterampilan dan karya saya ke depannya.
+            Website portofolio ini saya buat sebagai latihan sekaligus tempat untuk mendokumentasikan beberapa tugas
+            dan project kecil yang sudah saya kerjakan selama kuliah.
           </p>
         </div>
       </div>
     </section>
 
+    <!-- Keahlian -->
     <section class="section" id="skills">
-      <div class="section__header">
-        <span class="section__index">02.</span>
-        <h2 class="section__title">Keahlian</h2>
-      </div>
-      <div class="section__body">
-        <div class="skills__group">
-          <h3 class="skills__heading">Dikuasai</h3>
-          <dl class="skills__grid">
-            <div class="skills__item">
-              <dt>HTML</dt>
-              <dd>
-                Struktur dokumen semantik (header, main, section, footer), heading dan paragraf, list, link, gambar
-                (alt), serta form dasar.
-              </dd>
-            </div>
-            <div class="skills__item">
-              <dt>CSS: dasar dan selektor</dt>
-              <dd>Selector, specificity, cascade, variabel CSS (custom properties), dan reset dasar.</dd>
-            </div>
-            <div class="skills__item">
-              <dt>CSS: tipografi dan warna</dt>
-              <dd>Pengaturan font, ukuran dan jarak baris, serta palet warna yang cocok untuk gaya editorial.</dd>
-            </div>
-            <div class="skills__item">
-              <dt>CSS: box model dan layout</dt>
-              <dd>Margin, padding, border, box-sizing, Flexbox, dan CSS Grid.</dd>
-            </div>
-            <div class="skills__item">
-              <dt>CSS: responsif dan interaksi ringan</dt>
-              <dd>Media queries untuk berbagai ukuran layar, hover dan focus state, serta transisi halus.</dd>
-            </div>
-          </dl>
+      <div class="container section-grid">
+        <div class="section-header">
+          <span class="section-number">02.</span>
+          <h2 class="section-title">Keahlian</h2>
         </div>
 
-        <div class="skills__group">
-          <h3 class="skills__heading">Sedang dipelajari</h3>
-          <ul class="chips">
-            <li class="chip chip--learning">Web accessibility</li>
-            <li class="chip chip--learning">Git dan GitHub</li>
-          </ul>
+        <div>
+          <div class="skills-group">
+            <h3 class="skills-heading">Yang dipelajari</h3>
+            <div class="skills-grid">
+              <div class="skill-card">
+                <h4>HTML Dasar &amp; Semantik</h4>
+                <p>
+                  Penyusunan struktur halaman menggunakan tag semantik (header, nav, main, section, article, footer),
+                  teks, list, link, gambar, serta audio dan video.
+                </p>
+              </div>
+
+              <div class="skill-card">
+                <h4>HTML Form &amp; Table</h4>
+                <p>
+                  Pembuatan tabel data beserta penggabungan sel (merging), serta formulir input menggunakan label,
+                  select, textarea, dan atribut required maupun autofocus.
+                </p>
+              </div>
+
+              <div class="skill-card">
+                <h4>CSS Dasar &amp; Tipografi</h4>
+                <p>
+                  Pengaturan penempatan CSS, warna, background, jenis font, serta styling teks agar tampilan halaman
+                  lebih rapi dan mudah dibaca.
+                </p>
+              </div>
+
+              <div class="skill-card">
+                <h4>CSS Selector &amp; Cascade</h4>
+                <p>
+                  Penggunaan simple selector, pseudo-selector, hingga complex selector, serta pemahaman aturan cascade,
+                  specificity, dan inheritance.
+                </p>
+              </div>
+
+              <div class="skill-card">
+                <h4>Box Model &amp; Positioning</h4>
+                <p>
+                  Pengaturan margin, padding, border, box-sizing, display block dan inline, float, serta position
+                  (fixed, sticky, dan z-index).
+                </p>
+              </div>
+
+              <div class="skill-card">
+                <h4>Layouting Flexbox &amp; Grid</h4>
+                <p>
+                  Penyusunan tata letak komponen dan kolom halaman web agar rapi menggunakan Flexbox dan CSS Grid.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-heading">Sedang didalami</h3>
+            <ul class="tag-list">
+              <li class="tag tag-learning">Responsive Web Design</li>
+              <li class="tag tag-learning">CSS Transition &amp; Animation</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Web Projects -->
     <section class="section" id="projects">
-      <div class="section__header">
-        <span class="section__index">03.</span>
-        <h2 class="section__title">Web Projects</h2>
-      </div>
-      <div class="section__body projects__list">
-        <article class="project">
-          <div class="project__media">
-            <img class="project__image" src="asset/penjaga-lentera.webp" width="800" height="500"
-              alt="Cuplikan tampilan game petualangan 2D Penjaga Lentera">
-          </div>
-          <div class="project__content">
-            <span class="project__index">Project 01</span>
-            <h3 class="project__title">Penjaga Lentera</h3>
-            <p class="project__desc">
-              Penjaga Lentera adalah game petualangan 2D yang mengikuti perjalanan Arka untuk menyelamatkan Nuri dan
-              merebut kembali Kristal Cahaya dari tangan Raja Gagak Besi. Pemain melewati 3 stage mulai dari Hutan Bambu
-              Senja, Tebing Awan, hingga Benteng Raja Gagak Besi sambil mengumpulkan daun emas, memanfaatkan jamur
-              pegas, dan menggunakan kekuatan cahaya untuk mengalahkan musuh.
-            </p>
-            <ul class="chips">
-              <li class="chip">HTML</li>
-              <li class="chip">CSS</li>
-              <li class="chip">JavaScript</li>
-            </ul>
-            <a class="project__link"
-              href="https://github.com/ibkarramadan-collab/web-projects/tree/main/Penjaga%20Lentera" target="_blank"
-              rel="noopener noreferrer">Lihat repository</a>
-          </div>
-        </article>
+      <div class="container section-grid">
+        <div class="section-header">
+          <span class="section-number">03.</span>
+          <h2 class="section-title">Web Projects</h2>
+        </div>
 
-        <article class="project">
-          <div class="project__media">
-            <img class="project__image" src="asset/py-drone.jpeg" width="800" height="500"
-              alt="Cuplikan tampilan game edukasi 3D PY-DRONE berlatar kota futuristik">
-          </div>
-          <div class="project__content">
-            <span class="project__index">Project 02</span>
-            <h3 class="project__title">PY-DRONE</h3>
-            <p class="project__desc">
-              PY-DRONE 3D adalah game petualangan edukasi 3D berlatar kota futuristik di mana pemain bertugas
-              mengendalikan drone kurir menggunakan perintah kode Python. Pemain menyelesaikan misi pengiriman paket
-              dengan menyusun logika program mulai dari pergerakan dasar, perulangan, hingga pengambilan keputusan
-              berbasis sensor.
-            </p>
-            <ul class="chips">
-              <li class="chip">HTML</li>
-              <li class="chip">CSS</li>
-              <li class="chip">JavaScript</li>
-              <li class="chip">Python</li>
-            </ul>
-            <a class="project__link" href="https://github.com/ibkarramadan-collab/web-projects/tree/main/PY-DRONE"
-              target="_blank" rel="noopener noreferrer">Lihat repository</a>
-          </div>
-        </article>
+        <div class="project-list">
+          <article class="project-card">
+            <div class="project-content">
+              <span class="project-label">Project 01</span>
+              <h3 class="project-title">Penjaga Lentera</h3>
+              <p class="project-desc">
+                Game platformer 2D berbasis web tentang petualangan Arka untuk menyelamatkan Nuri dan merebut kembali
+                Kristal Cahaya dari Raja Gagak Besi. Terdiri dari 3 stage (Hutan Bambu Senja, Tebing Awan, dan Benteng
+                Raja Gagak Besi) dengan rintangan jamur pegas serta item daun emas.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">JavaScript</li>
+              </ul>
+              <a class="project-link"
+                href="https://github.com/ibkarramadan-collab/web-projects/tree/main/Penjaga%20Lentera"
+                target="_blank">Lihat repository</a>
+            </div>
+            <div class="project-media">
+              <img class="project-image" src="asset/penjaga-lentera.webp" alt="Tampilan game Penjaga Lentera">
+            </div>
+          </article>
 
-        <article class="project">
-          <div class="project__media">
-            <img class="project__image" src="asset/uang-kos.webp" width="800" height="500"
-              alt="Cuplikan antarmuka aplikasi pencatatan keuangan web Uang Kos">
-          </div>
-          <div class="project__content">
-            <span class="project__index">Project 03</span>
-            <h3 class="project__title">Uang Kos</h3>
-            <p class="project__desc">
-              Uang Kos adalah aplikasi web yang dirancang untuk membantu pengguna mengelola keuangan sehari-hari dengan
-              lebih efisien. Aplikasi ini memungkinkan pengguna mencatat pemasukan dan pengeluaran, serta melihat
-              laporan keuangan secara real-time.
-            </p>
-            <ul class="chips">
-              <li class="chip">HTML</li>
-              <li class="chip">CSS</li>
-              <li class="chip">JavaScript</li>
-            </ul>
-            <a class="project__link" href="https://github.com/ibkarramadan-collab/web-projects/tree/main/KAS-FLOW"
-              target="_blank" rel="noopener noreferrer">Lihat repository</a>
-          </div>
-        </article>
+          <article class="project-card">
+            <div class="project-content">
+              <span class="project-label">Project 02</span>
+              <h3 class="project-title">PY-DRONE</h3>
+              <p class="project-desc">
+                Game edukasi 3D di mana pemain mengendalikan drone pengantar paket menggunakan perintah kode Python
+                dasar, mulai dari gerakan arah, perulangan, hingga kondisi sensor sederhana.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">Python</li>
+              </ul>
+              <a class="project-link" href="https://github.com/ibkarramadan-collab/web-projects/tree/main/PY-DRONE"
+                target="_blank">Lihat repository</a>
+            </div>
+            <div class="project-media">
+              <img class="project-image" src="asset/py-drone.jpeg" alt="Tampilan game PY-DRONE">
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-content">
+              <span class="project-label">Project 03</span>
+              <h3 class="project-title">Uang Kos</h3>
+              <p class="project-desc">
+                Aplikasi web sederhana untuk mencatat pemasukan dan pengeluaran harian anak kos, lengkap dengan
+                ringkasan saldo yang otomatis terhitung saat transaksi ditambahkan.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">JavaScript</li>
+              </ul>
+              <a class="project-link" href="https://github.com/ibkarramadan-collab/web-projects/tree/main/KAS-FLOW"
+                target="_blank">Lihat repository</a>
+            </div>
+            <div class="project-media">
+              <img class="project-image" src="asset/uang-kos.webp" alt="Tampilan aplikasi web Uang Kos">
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
+    <!-- Kontak -->
     <section class="section" id="contact">
-      <div class="section__header">
-        <span class="section__index">04.</span>
-        <h2 class="section__title">Kontak</h2>
-      </div>
-      <div class="section__body contact__layout">
-        <form class="form" action="mailto:ibkar.ramadan@gmail.com" method="post" enctype="text/plain">
-          <div>
-            <label class="form__label" for="nama">Nama</label>
-            <input class="form__field" type="text" id="nama" name="nama" placeholder="Nama lengkap kamu"
-              autocomplete="name" required>
-          </div>
-          <div>
-            <label class="form__label" for="email">Email</label>
-            <input class="form__field" type="email" id="email" name="email" placeholder="nama@email.com"
-              autocomplete="email" required>
-          </div>
-          <div>
-            <label class="form__label" for="pesan">Pesan</label>
-            <textarea class="form__field" id="pesan" name="pesan" rows="5"
-              placeholder="Tulis pesan atau ajakan kolaborasi..." autocomplete="off" required></textarea>
-          </div>
-          <button class="btn btn--primary form__submit" type="submit">Kirim pesan</button>
-        </form>
+      <div class="container section-grid">
+        <div class="section-header">
+          <span class="section-number">04.</span>
+          <h2 class="section-title">Kontak</h2>
+        </div>
 
-        <div class="contact__links">
-          <a class="contact__pill" href="https://mail.google.com/mail/?view=cm&to=ibkar.ramadan@gmail.com"
-            target="_blank" rel="noopener noreferrer">
-            <strong>Email</strong>
-            <span>ibkar.ramadan@gmail.com</span>
-          </a>
-          <a class="contact__pill" href="https://github.com/ibkarramadan-collab" target="_blank"
-            rel="noopener noreferrer">
-            <strong>GitHub</strong>
-            <span>github.com/ibkarramadan-collab</span>
-          </a>
-          <a class="contact__pill" href="https://www.instagram.com/ibrmdn_/" target="_blank" rel="noopener noreferrer">
-            <strong>Instagram</strong>
-            <span>@ibrmdn_</span>
-          </a>
+        <div class="contact-content">
+          <form class="contact-form" action="mailto:ibkar.ramadan@gmail.com" method="post" enctype="text/plain">
+            <div class="form-group">
+              <label for="nama">Nama</label>
+              <input type="text" id="nama" name="nama" placeholder="Nama lengkap kamu" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan di sini..." required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Kirim pesan</button>
+          </form>
+
+          <div class="contact-links">
+            <a class="contact-pill" href="https://mail.google.com/mail/?view=cm&to=ibkar.ramadan@gmail.com"
+              target="_blank">
+              <strong>Email</strong>
+              <span>ibkar.ramadan@gmail.com</span>
+            </a>
+            <a class="contact-pill" href="https://github.com/ibkarramadan-collab" target="_blank">
+              <strong>GitHub</strong>
+              <span>github.com/ibkarramadan-collab</span>
+            </a>
+            <a class="contact-pill" href="https://www.instagram.com/ibrmdn_/" target="_blank">
+              <strong>Instagram</strong>
+              <span>@ibrmdn_</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>&copy; 2026 Ibkar Ramadan. Dibuat dengan HTML dan CSS.</p>
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Ibkar Ramadan. Dibuat dengan HTML dan CSS.</p>
+    </div>
   </footer>
 </body>
 
