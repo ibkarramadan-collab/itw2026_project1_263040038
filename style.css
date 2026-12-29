@@ -1,0 +1,50 @@
+/* CSS Variables */
+:root {
+  --bg-page: #fbfaf7;
+  --bg-card: #ffffff;
+  --bg-accent: #e3f2eb;
+  --text-main: #17211d;
+  --text-muted: #525f59;
+  --primary: #14533c;
+  --primary-dark: #0e3d2c;
+  --border: #e2dfd7;
+  --border-accent: #b8dccb;
+  --font-heading: "Newsreader", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  background-image:
+    linear-gradient(to right, rgba(20, 83, 60, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 83, 60, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--text-main);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
