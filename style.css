@@ -356,3 +356,84 @@ a {
   border: 1px dashed var(--border-accent);
   color: var(--primary);
 }
+
+/* PROJECTS SECTION */
+.project-list {
+  display: grid;
+  gap: 24px;
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: 1.05fr 1.15fr;
+  gap: 28px;
+  align-items: center;
+  padding: 24px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.project-card:hover {
+  border-color: var(--border-accent);
+  transform: translateY(-2px);
+}
+
+.project-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.project-label {
+  font-family: monospace;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.project-title {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.project-desc {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 4px;
+  padding-bottom: 2px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--primary);
+  border-bottom: 2px solid var(--border-accent);
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.project-link::after {
+  content: " →";
+}
+
+.project-link:hover {
+  border-color: var(--primary);
+}
+
+.project-media {
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background-color: #f3f1eb;
+}
+
+.project-image {
+  width: 100%;
+  height: auto;
+}
